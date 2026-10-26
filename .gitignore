@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.env
+.env.local
+.DS_Store
+*.log
+projec/
+Материалы_этапов/
+*.pdf
+.cursor/
+agent-tools/
+
+dist/
+coverage/
