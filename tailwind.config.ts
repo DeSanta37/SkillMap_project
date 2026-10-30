@@ -44,7 +44,7 @@ const config: Config = {
         }
       },
       animation: {
-        "fade-in-up": "fadeInUp 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards",
+        "fade-in-up": "fadeInUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards",
         "fade-in": "fadeIn 0.3s ease-out forwards",
         "slide-in-right": "slideInRight 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards",
         "float-a": "floatWaveA 4.3s ease-in-out infinite",
