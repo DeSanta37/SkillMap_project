@@ -140,7 +140,7 @@ export default function SkillGraphCanvas({
         }}
       >
         <div
-          className="relative mx-auto transition-all duration-200"
+          className="relative mx-auto transition-all duration-150"
           style={{
             width: layout.canvasWidth * zoom,
             height: layout.canvasHeight * zoom,
