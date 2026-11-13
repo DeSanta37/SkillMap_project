@@ -20,7 +20,7 @@ export const STUDY_DEPTH_META: Record<
     shortTitle: "Начальный",
     description:
       "Максимально подробный маршрут: включает знакомство с инструментами с нуля (например, интерфейс Figma или основы Git), базовую теорию, основной стек и продакшн-практику.",
-    hoursMultiplier: 1.2,
+    hoursMultiplier: 1.15,
   },
   intermediate: {
     label: "Основной и продвинутый стек",
