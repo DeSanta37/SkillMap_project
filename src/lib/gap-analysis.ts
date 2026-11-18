@@ -232,7 +232,7 @@ export function buildGapAnalysis(
   if (currentWeekSkills.length > 0) {
     weeklyPlan.push({
       weekNumber: currentWeek,
-      title: `Неделя ${currentWeek}: итоговая практика и закрепление`,
+      title: `Неделя ${currentWeek}: закрепление и итоговая практика`,
       skills: currentWeekSkills,
       totalHours: currentWeekHours,
       milestoneProject: `Финальный проект для портфолио по направлению «${adaptedGraph.title}»`,
