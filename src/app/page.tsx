@@ -392,7 +392,7 @@ export default function SkillMapApp() {
 
           <div className="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
             <div className="flex items-center justify-between text-xs font-medium text-slate-500">
-              <span>Ориентировочный срок</span>
+              <span>Ориентир по срокам</span>
               <Calendar className="w-4 h-4 text-indigo-600" />
             </div>
             <div className="mt-2 flex items-baseline gap-2">
