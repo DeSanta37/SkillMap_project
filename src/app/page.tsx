@@ -421,7 +421,7 @@ export default function SkillMapApp() {
               }`}
             >
               <Calendar className="w-4 h-4" />
-              План по неделям ({analysis.weeklyPlan.length} нед.)
+              План на недели ({analysis.weeklyPlan.length} нед.)
             </button>
             <button
               onClick={() => setActiveTab("gap")}
