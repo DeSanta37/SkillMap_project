@@ -11,6 +11,10 @@ export async function POST(req: NextRequest) {
     }
 
     const cleanUsername = githubUsername.trim();
+    if (!cleanUsername) {
+      return NextResponse.json({ error: "Укажите никнейм GitHub" }, { status: 400 });
+    }
+
     const ghRes = await fetch(
       `https://api.github.com/users/${encodeURIComponent(cleanUsername)}/repos?per_page=50&sort=updated`,
       {
@@ -30,6 +34,12 @@ export async function POST(req: NextRequest) {
     }
 
     const repos: Array<{ language: string | null; topics?: string[] }> = await ghRes.json();
+    if (!Array.isArray(repos) || repos.length === 0) {
+      return NextResponse.json(
+        { error: "У пользователя нет публичных репозиториев" },
+        { status: 404 }
+      );
+    }
     const detectedTokens = new Set<string>(["git"]);
 
     for (const repo of repos) {
