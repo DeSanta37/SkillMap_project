@@ -69,7 +69,7 @@ export default function OnboardingWizard({
   const [githubNick, setGithubNick] = useState(initialGithub || "");
 
   const [buildPhase, setBuildPhase] = useState<"idle" | "generating" | "ready">("idle");
-  const [loadingStageText, setLoadingStageText] = useState("Смотрим цель и ваши ответы...");
+  const [loadingStageText, setLoadingStageText] = useState("Анализируем выбранную цель и ответы...");
 
   const currentProfessionObj = professions.find((p) => p.id === selectedProf);
   const builtInQuestions =
