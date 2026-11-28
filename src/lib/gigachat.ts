@@ -18,7 +18,7 @@ export async function getGigaChatAccessToken(): Promise<string | null> {
 
   if (
     globalGiga.gigaTokenCache &&
-    globalGiga.gigaTokenCache.expiresAt > now + 60_000
+    globalGiga.gigaTokenCache.expiresAt > now + 90_000
   ) {
     return globalGiga.gigaTokenCache.accessToken;
   }
@@ -50,7 +50,7 @@ export async function getGigaChatAccessToken(): Promise<string | null> {
 
     globalGiga.gigaTokenCache = {
       accessToken: data.access_token,
-      expiresAt: data.expires_at || now + 25 * 60_000,
+      expiresAt: data.expires_at || now + 25 * 90_000,
     };
 
     return data.access_token;
