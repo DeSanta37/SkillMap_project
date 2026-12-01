@@ -20,7 +20,7 @@ export async function POST(req: NextRequest) {
       {
         headers: {
           Accept: "application/vnd.github+json",
-          "User-Agent": "SkillMap-Web-App",
+          "User-Agent": "SkillMap-Student-App",
         },
         next: { revalidate: 60 },
       }
