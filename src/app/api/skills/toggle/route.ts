@@ -6,6 +6,9 @@ import { buildGapAnalysis } from "@/lib/gap-analysis";
 export async function POST(req: NextRequest) {
   try {
     const { skillId } = await req.json();
+    if (!skillId || typeof skillId !== "string") {
+      return NextResponse.json({ error: "Укажите skillId" }, { status: 400 });
+    }
     const userId = req.cookies.get("skillmap_uid")?.value || "demo-student";
     const user = getOrCreateUser(userId);
 
