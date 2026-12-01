@@ -391,7 +391,7 @@ export default function OnboardingWizard({
                   setUseCustomRole(true);
                   setCustomRole(e.target.value);
                 }}
-                placeholder="Например: ИИ-разработка, Кибербезопасность или Системный аналитик"
+                placeholder="Например: фронтенд, аналитика данных или UX-дизайн"
                 className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:border-blue-500 focus:outline-none"
               />
             </div>
@@ -632,7 +632,7 @@ export default function OnboardingWizard({
                   type="text"
                   value={githubNick}
                   onChange={(e) => setGithubNick(e.target.value)}
-                  placeholder="Например: gaearon или torvalds"
+                  placeholder="Ник на GitHub, например: gaearon"
                   className="w-full rounded-xl border border-slate-300 pl-11 pr-4 py-2.5 text-sm focus:border-blue-500 focus:outline-none"
                 />
               </div>
