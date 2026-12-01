@@ -219,7 +219,7 @@ export default function SkillMapApp() {
       <div className="min-h-screen flex items-center justify-center bg-slate-50">
         <div className="flex items-center gap-3 text-blue-600 font-semibold">
           <Loader2 className="w-6 h-6 animate-spin" />
-          Загрузка SkillMap...
+          Загружаем SkillMap...
         </div>
       </div>
     );
@@ -327,7 +327,7 @@ export default function SkillMapApp() {
                   <Github className="w-4 h-4 text-slate-400 absolute left-3 top-2.5" />
                   <input
                     type="text"
-                    placeholder="Например: gaearon или torvalds"
+                    placeholder="Ник на GitHub, например: gaearon"
                     value={githubNick}
                     onChange={(e) => setGithubNick(e.target.value)}
                     className="w-full rounded-xl border border-slate-300 pl-9 pr-3 py-2 text-sm focus:border-blue-500 focus:outline-none"
@@ -348,7 +348,7 @@ export default function SkillMapApp() {
         <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           <div className="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
             <div className="flex items-center justify-between text-xs font-medium text-slate-500">
-              <span>Освоение программы</span>
+              <span>Прогресс по программе</span>
               <Award className="w-4 h-4 text-blue-600" />
             </div>
             <div className="mt-2 flex items-baseline gap-2">
@@ -392,14 +392,14 @@ export default function SkillMapApp() {
 
           <div className="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
             <div className="flex items-center justify-between text-xs font-medium text-slate-500">
-              <span>Ориентир по срокам</span>
+              <span>Ориентировочный срок</span>
               <Calendar className="w-4 h-4 text-indigo-600" />
             </div>
             <div className="mt-2 flex items-baseline gap-2">
               <span className="text-3xl font-extrabold text-slate-900">{analysis.estimatedWeeks}</span>
               <span className="text-xs text-slate-500">нед. (~{analysis.totalRemainingHours} ч.)</span>
             </div>
-            <p className="text-xs text-slate-500 mt-1">При темпе ~12 часов в неделю</p>
+            <p className="text-xs text-slate-500 mt-1">Ориентир при темпе около 12 часов в неделю</p>
           </div>
         </section>
 
@@ -421,7 +421,7 @@ export default function SkillMapApp() {
               }`}
             >
               <Calendar className="w-4 h-4" />
-              План на недели ({analysis.weeklyPlan.length} нед.)
+              План по неделям ({analysis.weeklyPlan.length} нед.)
             </button>
             <button
               onClick={() => setActiveTab("gap")}
