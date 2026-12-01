@@ -203,7 +203,7 @@ export function buildGapAnalysis(
   let currentWeekSkills: RoadmapWeek["skills"] = [];
 
   for (const skill of sortedMissing) {
-    if (currentWeekHours > 0 && currentWeekHours + skill.estimatedHours > weeklyHoursBudget * 1.45) {
+    if (currentWeekHours > 0 && currentWeekHours + skill.estimatedHours > weeklyHoursBudget * 1.5) {
       weeklyPlan.push({
         weekNumber: currentWeek,
         title: `Неделя ${currentWeek}: освоение модуля «${currentWeekSkills[0].title}»`,
@@ -232,7 +232,7 @@ export function buildGapAnalysis(
   if (currentWeekSkills.length > 0) {
     weeklyPlan.push({
       weekNumber: currentWeek,
-      title: `Неделя ${currentWeek}: закрепление и итоговая практика`,
+      title: `Неделя ${currentWeek}: итоговая практика и закрепление`,
       skills: currentWeekSkills,
       totalHours: currentWeekHours,
       milestoneProject: `Финальный проект для портфолио по направлению «${adaptedGraph.title}»`,
