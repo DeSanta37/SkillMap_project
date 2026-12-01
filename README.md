@@ -30,10 +30,14 @@ Next.js, React, TypeScript, Tailwind CSS, GigaChat API, GitHub API.
 
 ## Команда
 
-- **DeSanta** — тимлид, архитектура, GigaChat
+- **DeSanta37** — тимлид, архитектура, GigaChat
 - **Maloy121345** — API, gap analysis, GitHub-импорт
 - **alexey7ershov-cyber** — дизайн и фронтенд
 
 ## Статус
 
 Рабочая версия к контрольной точке.
+
+## Если что-то падает
+
+Перезапусти `npm run dev` и проверь `.env`. Без ключа GigaChat карта всё равно строится из локальной базы.
